@@ -1,0 +1,17 @@
+icd10_code,icd10_desc,valid_year
+I10,Essential (primary) hypertension,2026
+E11.9,Type 2 diabetes mellitus without complications,2026
+E10.9,Type 1 diabetes mellitus without complications,2026
+J45.909,"Unspecified asthma, uncomplicated",2026
+J18.9,"Pneumonia, unspecified organism",2026
+E11.65,Type 2 diabetes mellitus with hyperglycemia,2026
+I50.9,"Heart failure, unspecified",2026
+I50.1,Left ventricular failure,2026
+I21.9,"Acute myocardial infarction, unspecified",2026
+J44.9,"Chronic obstructive pulmonary disease, unspecified",2026
+R50.9,"Fever, unspecified",2026
+R06.02,Shortness of breath,2026
+O46.90,"Antepartum hemorrhage, unspecified",2026
+R73.9,"Hyperglycemia, unspecified",2026
+D64.9,"Anemia, unspecified",2026
+A49.9,"Bacterial infection, unspecified",2026

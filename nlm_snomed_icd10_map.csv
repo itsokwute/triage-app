@@ -1,0 +1,17 @@
+snomed_code,snomed_desc,icd10_code,icd10_desc,condition_rule
+38341003,Hypertensive disorder,I10,Essential (primary) hypertension,none
+73211009,Diabetes mellitus,E11.9,"Type 2 diabetes mellitus without complications",age>=18
+73211009,Diabetes mellitus,E10.9,"Type 1 diabetes mellitus without complications",age<18
+195967001,Asthma,J45.909,"Unspecified asthma, uncomplicated",none
+233604007,Pneumonia,J18.9,"Pneumonia, unspecified organism",none
+44054006,Diabetes mellitus type 2,E11.65,Type 2 diabetes mellitus with hyperglycemia,none
+84114007,Heart failure,I50.9,"Heart failure, unspecified",age>=65
+84114007,Heart failure,I50.1,Left ventricular failure,age<65
+22298006,Myocardial infarction,I21.9,"Acute myocardial infarction, unspecified",none
+13645005,Chronic obstructive pulmonary disease,J44.9,"Chronic obstructive pulmonary disease, unspecified",none
+386661006,Fever,R50.9,"Fever, unspecified",none
+267036007,Dyspnea,R06.02,Shortness of breath,none
+198992004,Antepartum hemorrhage,O46.90,"Antepartum hemorrhage, unspecified",sex=F
+80394007,Hyperglycemia,R73.9,"Hyperglycemia, unspecified",none
+271737000,Anemia,D64.9,"Anemia, unspecified",none
+40733004,Infectious disease,A49.9,"Bacterial infection, unspecified",none

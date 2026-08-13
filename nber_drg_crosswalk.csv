@@ -1,0 +1,17 @@
+icd10_code,ms_drg,mdc,drg_desc,relative_weight,avg_los
+I10,309,MDC 05,Cardiac Arrhythmia w/o CC/MCC,0.6892,2.1
+E11.9,638,MDC 10,Diabetes w/o CC/MCC,0.6234,2.4
+E10.9,638,MDC 10,Diabetes w/o CC/MCC,0.6234,2.4
+J45.909,202,MDC 04,Bronchitis & Asthma w/o CC/MCC,0.7145,2.6
+J18.9,195,MDC 04,Simple Pneumonia & Pleurisy w/o CC/MCC,0.7511,3.5
+E11.65,637,MDC 10,Diabetes w/MCC,1.1892,3.8
+I50.9,293,MDC 05,Heart Failure & Shock w/o CC/MCC,0.6521,2.9
+I50.1,291,MDC 05,Heart Failure & Shock w/MCC,1.4523,4.5
+I21.9,282,MDC 05,Acute MI w/o CC/MCC,1.0982,3.2
+J44.9,192,MDC 04,COPD w/o CC/MCC,0.7233,2.8
+R50.9,864,MDC 18,Fever w/o CC/MCC,0.7419,2.5
+R06.02,204,MDC 04,Respiratory Signs & Symptoms w/o CC/MCC,0.6712,2.3
+O46.90,775,MDC 14,Threatened Abortion,0.5891,2.0
+R73.9,640,MDC 10,Misc Disorders of Nutrition/Metabolism w/o CC/MCC,0.6103,2.2
+D64.9,813,MDC 16,"Coagulation, Blood, Blood-Forming Disorders w/o CC/MCC",0.7024,2.9
+A49.9,872,MDC 18,Septicemia w/o MV 96+ Hrs w/o MCC,1.0212,3.7
